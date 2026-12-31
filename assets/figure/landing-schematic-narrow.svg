@@ -1,0 +1,71 @@
+<svg class="schem" viewBox="0 0 290 548" role="img" aria-label="Three-panel schematic. a: genetic variation, development, cell identity and environment converge on DNA methylation. b: a regulatory variant roughly six kilobases away contacts a CpG island through a chromatin loop, so one allele leaves the island unmethylated and the other methylated. c: the observed variation in methylation at that site is attributed between genetics, cell composition, environment, development and an unexplained remainder.">
+<text class="pl" x="10" y="14">a</text><text class="pt" x="23" y="14">Four sources converge on the epigenome</text>
+<path class="flow" d="M145 40V108"/>
+<path class="flow" d="M135 40H155"/>
+<rect class="unit" x="10" y="28" width="125" height="24" rx="2"/><text class="unit-label" x="72.5" y="40.0" text-anchor="middle" dy=".33em">Genetic variation</text>
+<path class="flow" d="M135 40H155"/>
+<rect class="unit" x="155" y="28" width="125" height="24" rx="2"/><text class="unit-label" x="217.5" y="40.0" text-anchor="middle" dy=".33em">Development</text>
+<path class="flow" d="M135 74H155"/>
+<rect class="unit" x="10" y="62" width="125" height="24" rx="2"/><text class="unit-label" x="72.5" y="74.0" text-anchor="middle" dy=".33em">Cell identity</text>
+<path class="flow" d="M135 74H155"/>
+<rect class="unit" x="155" y="62" width="125" height="24" rx="2"/><text class="unit-label" x="217.5" y="74.0" text-anchor="middle" dy=".33em">Environment</text>
+<path class="head" d="M141.5 105l3.5 4 3.5-4"/>
+<path class="rail" d="M10 126H280 M10 133H280"/><path class="rung" d="M21 126v7"/><path class="rung" d="M32 126v7"/><path class="rung" d="M43 126v7"/><path class="rung" d="M54 126v7"/><path class="rung" d="M65 126v7"/><path class="rung" d="M76 126v7"/><path class="rung" d="M87 126v7"/><path class="rung" d="M98 126v7"/><path class="rung" d="M109 126v7"/><path class="rung" d="M120 126v7"/><path class="rung" d="M131 126v7"/><path class="rung" d="M142 126v7"/><path class="rung" d="M153 126v7"/><path class="rung" d="M164 126v7"/><path class="rung" d="M175 126v7"/><path class="rung" d="M186 126v7"/><path class="rung" d="M197 126v7"/><path class="rung" d="M208 126v7"/><path class="rung" d="M219 126v7"/><path class="rung" d="M230 126v7"/><path class="rung" d="M241 126v7"/><path class="rung" d="M252 126v7"/><path class="rung" d="M263 126v7"/><path class="rung" d="M274 126v7"/>
+<path class="stem" d="M24.0 126V113.0"/><circle class="cpg-fill" cx="24.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M44.0 126V113.0"/><circle class="cpg-open" cx="44.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M64.0 126V113.0"/><circle class="cpg-fill" cx="64.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M84.0 126V113.0"/><circle class="cpg-fill" cx="84.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M104.0 126V113.0"/><circle class="cpg-open" cx="104.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M122.0 126V113.0"/><circle class="cpg-fill" cx="122.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M168.0 126V113.0"/><circle class="cpg-open" cx="168.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M188.0 126V113.0"/><circle class="cpg-fill" cx="188.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M208.0 126V113.0"/><circle class="cpg-fill" cx="208.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M228.0 126V113.0"/><circle class="cpg-open" cx="228.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M248.0 126V113.0"/><circle class="cpg-fill" cx="248.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M268.0 126V113.0"/><circle class="cpg-fill" cx="268.0" cy="110.6" r="3.4"/>
+<text class="note" x="10" y="149">DNA methylation</text>
+<text class="pl" x="10" y="184">b</text><text class="pt" x="23" y="184">A distal variant can set the state of a CpG island</text>
+<rect class="band" x="40" y="225" width="70" height="34"/>
+<path class="rail" d="M10 252H280 M10 259H280"/><path class="rung" d="M21 252v7"/><path class="rung" d="M32 252v7"/><path class="rung" d="M43 252v7"/><path class="rung" d="M54 252v7"/><path class="rung" d="M65 252v7"/><path class="rung" d="M76 252v7"/><path class="rung" d="M87 252v7"/><path class="rung" d="M98 252v7"/><path class="rung" d="M109 252v7"/><path class="rung" d="M120 252v7"/><path class="rung" d="M131 252v7"/><path class="rung" d="M142 252v7"/><path class="rung" d="M153 252v7"/><path class="rung" d="M164 252v7"/><path class="rung" d="M175 252v7"/><path class="rung" d="M186 252v7"/><path class="rung" d="M197 252v7"/><path class="rung" d="M208 252v7"/><path class="rung" d="M219 252v7"/><path class="rung" d="M230 252v7"/><path class="rung" d="M241 252v7"/><path class="rung" d="M252 252v7"/><path class="rung" d="M263 252v7"/><path class="rung" d="M274 252v7"/>
+<text class="note" x="75" y="218" text-anchor="middle">CpG island</text>
+<path class="loop" d="M225 250Q150 200 75 250"/>
+<text class="note accent" x="150" y="218" text-anchor="middle">chromatin looping</text>
+<path class="variant" d="M225 250.5l5 5-5 5-5-5Z"/>
+<text class="note accent" x="282" y="233" text-anchor="end">regulatory variant</text>
+<path class="measure" d="M75 263v6M225 263v6M75 266H225"/>
+<text class="note" x="150" y="280" text-anchor="middle">&#8776; 6 kb</text>
+<text class="row-label" x="10" y="304" dy=".33em">allele A</text>
+<circle class="cpg-open" cx="60" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="72" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="84" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="96" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="108" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="120" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="132" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="144" cy="304" r="3.4"/>
+<text class="note" x="156" y="304" dy=".33em">island stays unmethylated</text>
+<text class="row-label" x="10" y="328" dy=".33em">allele B</text>
+<circle class="cpg-fill" cx="60" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="72" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="84" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="96" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="108" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="120" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="132" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="144" cy="328" r="3.4"/>
+<text class="note" x="156" y="328" dy=".33em">island becomes methylated</text>
+<text class="pl" x="10" y="370">c</text><text class="pt" x="23" y="370">Attributing the variation</text>
+<rect class="observed" x="35" y="384" width="220" height="24" rx="2"/>
+<text class="unit-label" x="145" y="396" text-anchor="middle" dy=".33em">variation in methylation at this site</text>
+<path class="flow" d="M145 408V506"/>
+<path class="head" d="M141.5 503l3.5 4 3.5-4"/>
+<path class="flow" d="M135 436H155"/>
+<rect class="unit" x="10" y="424" width="125" height="24" rx="2"/><text class="unit-label" x="72.5" y="436.0" text-anchor="middle" dy=".33em">Genetics</text>
+<path class="flow" d="M135 436H155"/>
+<rect class="unit" x="155" y="424" width="125" height="24" rx="2"/><text class="unit-label" x="217.5" y="436.0" text-anchor="middle" dy=".33em">Cell composition</text>
+<path class="flow" d="M135 472H155"/>
+<rect class="unit" x="10" y="460" width="125" height="24" rx="2"/><text class="unit-label" x="72.5" y="472.0" text-anchor="middle" dy=".33em">Environment</text>
+<path class="flow" d="M135 472H155"/>
+<rect class="unit" x="155" y="460" width="125" height="24" rx="2"/><text class="unit-label" x="217.5" y="472.0" text-anchor="middle" dy=".33em">Development</text>
+<rect class="unit dashed" x="82" y="511" width="125" height="24" rx="2"/><text class="unit-label" x="144.5" y="523.0" text-anchor="middle" dy=".33em">Unexplained</text>
+</svg>

@@ -1,3 +1,19 @@
+# Homepage hero figure
+
+Two drawings are available. To choose one, run either line from the repository root:
+
+```sh
+python3 figure/set-hero.py schematic
+python3 figure/set-hero.py data
+```
+
+This copies the drawing and its caption into `index.html`. Run it again after
+regenerating a figure, because the page holds a copy of the SVG. Captions are
+at the top of `set-hero.py`. The schematic has a second, narrower drawing for
+phones; the data figure scrolls sideways there.
+
+---
+
 # Landing-page figure
 
 `landing-figure.R` generates `assets/figure/landing-figure.svg` — the four-panel
@@ -47,7 +63,8 @@ Two `theme()` traps worth knowing, both already handled: setting `axis.text` or
 
 # Landing-page schematic
 
-`landing-schematic.py` generates `assets/figure/landing-schematic.svg` — a
+`landing-schematic.py` generates `assets/figure/landing-schematic.svg`, and
+`landing-schematic-narrow.svg` for phones — a
 Nature Reviews-style concept figure covering the same ground as the data figure,
 but explaining the mechanism rather than showing a result.
 

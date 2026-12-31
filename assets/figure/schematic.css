@@ -1,5 +1,5 @@
-.schem{display:block;width:100%;height:auto;font-family:"Instrument Sans",system-ui,sans-serif}
-.schem text{fill:var(--ink)}
+.schem{display:block;width:100%;height:auto;font-family:var(--font-ui)}
+:where(.schem) text{fill:var(--ink)}
 .pl{font-size:11.5px;font-weight:700;fill:var(--ink)}
 .pt{font-size:10.5px;fill:var(--muted);letter-spacing:.01em}
 .unit{fill:none;stroke:var(--muted);stroke-width:1;vector-effect:non-scaling-stroke}

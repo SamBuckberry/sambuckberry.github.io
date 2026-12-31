@@ -1,0 +1,98 @@
+/* Theme: every colour and font on the homepage is set in this file.
+
+   Two themes are on the shortlist. To switch, change data-theme on the <html>
+   tag of index.html:
+     data-theme="journal"      Journal plate
+     data-theme="methylation"  Methylation motif
+   Both have a light and a dark palette, chosen by the reader's system setting.
+   Once one is picked, the other block (and its font) can be deleted. */
+
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Inter:ital,wght@0,400..600;1,400&family=Inter+Tight:wght@500;600&display=swap");
+
+:root { color-scheme: light dark; }
+
+/* ---------------------------------------------------------- Journal plate */
+[data-theme="journal"] {
+  --paper: #F6F3EC;
+  --ink: #141414;
+  --body: #3D3932;
+  --muted: #5A554C;
+  --faint: #8B8779;      /* figure line work only, too light for text */
+  --rule: #CFC8B8;
+  --rule-strong: #141414;
+  --accent: #8E4A14;
+  --accent-hover: #5E300B;
+  --band: rgba(160, 88, 28, .09);
+
+  --font-display: "Newsreader", Georgia, serif;
+  --font-body: "Newsreader", Georgia, serif;
+  --font-ui: "Inter", system-ui, sans-serif;
+  --display-weight: 500;
+  --display-tracking: -.02em;
+  --body-size: 1.125rem;
+  --eyebrow-case: uppercase;
+  --eyebrow-tracking: .14em;
+
+  --header-bar: 3px;     /* accent bar under the header */
+  --motif: none;         /* methylation track, off in this theme */
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="journal"] {
+    --paper: #16150F;
+    --ink: #EDE9DC;
+    --body: #CFCABA;
+    --muted: #A19C8C;
+    --faint: #77725F;
+    --rule: #37342A;
+    --rule-strong: #A19C8C;
+    --accent: #DB8B53;
+    --accent-hover: #F0B183;
+    --band: rgba(219, 139, 83, .12);
+  }
+}
+
+/* ------------------------------------------------------ Methylation motif */
+[data-theme="methylation"] {
+  --paper: #FFFFFF;
+  --ink: #111111;
+  --body: #2A2A2A;
+  --muted: #5C5C5C;
+  --faint: #8C8C8C;
+  --rule: #E2E2E2;
+  --rule-strong: #E2E2E2;
+  --accent: #0F6E6A;
+  --accent-hover: #111111;
+  --band: rgba(15, 110, 106, .09);
+
+  --font-display: "Inter Tight", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-ui: "Inter", system-ui, sans-serif;
+  --display-weight: 600;
+  --display-tracking: -.025em;
+  --body-size: 1.0625rem;
+  --eyebrow-case: none;
+  --eyebrow-tracking: 0;
+
+  --header-bar: 0px;
+  --motif: block;
+}
+@media (prefers-color-scheme: dark) {
+  [data-theme="methylation"] {
+    --paper: #101413;
+    --ink: #ECF0EF;
+    --body: #CDD4D2;
+    --muted: #9DA7A5;
+    --faint: #6C7674;
+    --rule: #2B3231;
+    --rule-strong: #2B3231;
+    --accent: #5CC2BB;
+    --accent-hover: #ECF0EF;
+    --band: rgba(92, 194, 187, .12);
+  }
+}
+
+/* Names the two figure files use */
+[data-theme] {
+  --data-a: var(--body);
+  --data-b: var(--accent);
+}

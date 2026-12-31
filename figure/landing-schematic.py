@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Nature Reviews-style concept schematic for the landing page."""
-import math
+import pathlib
 
 W, H = 640, 458
 out = []
@@ -108,5 +108,73 @@ for i, lab in enumerate(sources):
 
 A('</svg>')
 
-open("/home/user/sambuckberry.github.io/assets/figure/landing-schematic.svg", "w", encoding="utf-8").write("\n".join(out))
-print("wrote schematic:", sum(len(o) for o in out), "chars")
+OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "figure"
+(OUT / "landing-schematic.svg").write_text("\n".join(out), encoding="utf-8")
+
+# ================================================================ phone version
+# The same three panels redrawn in a 290-unit frame, so the lettering stays
+# readable at phone width instead of shrinking with the wide drawing.
+LABEL = out[0].split('aria-label="')[1].split('"')[0]
+W, H = 290, 548
+out.clear()
+A('<svg class="schem" viewBox="0 0 %d %d" role="img" aria-label="%s">' % (W, H, LABEL))
+
+LX, RX, BW, MID = 10, 155, 125, 145
+
+
+def ptitle(letter, text, y):
+    return ('<text class="pl" x="10" y="%d">%s</text>'
+            '<text class="pt" x="23" y="%d">%s</text>' % (y, letter, y, text))
+
+
+# ---------------------------------------------------------------- panel a
+A(ptitle("a", "Four sources converge on the epigenome", 14))
+A('<path class="flow" d="M%d 40V108"/>' % MID)
+for i, lab in enumerate(inputs):
+    x, y = (LX, RX)[i % 2], 28 + (i // 2) * 34
+    A('<path class="flow" d="M135 %dH155"/>' % (y + 12))
+    A(box(x, y, BW, 24, lab))
+A('<path class="head" d="M%.1f 105l3.5 4 3.5-4"/>' % (MID - 3.5))
+DNA_A = 126
+A(dna(10, 280, DNA_A))
+for x, f in [(24, 1), (44, 0), (64, 1), (84, 1), (104, 0), (122, 1),
+             (168, 0), (188, 1), (208, 1), (228, 0), (248, 1), (268, 1)]:
+    A(lolli(x, DNA_A, f))
+A('<text class="note" x="10" y="149">DNA methylation</text>')
+
+# ---------------------------------------------------------------- panel b
+A(ptitle("b", "A distal variant can set the state of a CpG island", 184))
+DNA_B, ISL, VAR = 252, 75, 225
+A('<rect class="band" x="40" y="%d" width="70" height="34"/>' % (DNA_B - 27))
+A(dna(10, 280, DNA_B))
+A('<text class="note" x="%d" y="%d" text-anchor="middle">CpG island</text>' % (ISL, DNA_B - 34))
+A('<path class="loop" d="M%d %dQ150 %d %d %d"/>' % (VAR, DNA_B - 2, DNA_B - 52, ISL, DNA_B - 2))
+A('<text class="note accent" x="150" y="%d" text-anchor="middle">chromatin looping</text>' % (DNA_B - 34))
+A('<path class="variant" d="M%d %.1fl5 5-5 5-5-5Z"/>' % (VAR, DNA_B - 1.5))
+A('<text class="note accent" x="282" y="%d" text-anchor="end">regulatory variant</text>' % (DNA_B - 19))
+A('<path class="measure" d="M%d %dv6M%d %dv6M%d %dH%d"/>'
+  % (ISL, DNA_B + 11, VAR, DNA_B + 11, ISL, DNA_B + 14, VAR))
+A('<text class="note" x="150" y="%d" text-anchor="middle">&#8776; 6 kb</text>' % (DNA_B + 28))
+for row, (lab, cls, state) in enumerate(
+        [("allele A", "cpg-open", "island stays unmethylated"),
+         ("allele B", "cpg-fill", "island becomes methylated")]):
+    y = 304 + row * 24
+    A('<text class="row-label" x="10" y="%d" dy=".33em">%s</text>' % (y, lab))
+    for i in range(8):
+        A('<circle class="%s" cx="%d" cy="%d" r="3.4"/>' % (cls, 60 + i * 12, y))
+    A('<text class="note" x="156" y="%d" dy=".33em">%s</text>' % (y, state))
+
+# ---------------------------------------------------------------- panel c
+A(ptitle("c", "Attributing the variation", 370))
+A('<rect class="observed" x="35" y="384" width="220" height="24" rx="2"/>')
+A('<text class="unit-label" x="145" y="396" text-anchor="middle" dy=".33em">variation in methylation at this site</text>')
+A('<path class="flow" d="M%d 408V506"/>' % MID)
+A('<path class="head" d="M%.1f 503l3.5 4 3.5-4"/>' % (MID - 3.5))
+for i, lab in enumerate(sources[:4]):
+    x, y = (LX, RX)[i % 2], 424 + (i // 2) * 36
+    A('<path class="flow" d="M135 %dH155"/>' % (y + 12))
+    A(box(x, y, BW, 24, lab))
+A(box(82, 511, BW, 24, sources[4], "unit dashed"))
+A('</svg>')
+(OUT / "landing-schematic-narrow.svg").write_text("\n".join(out), encoding="utf-8")
+print("wrote landing-schematic.svg and landing-schematic-narrow.svg")
