@@ -1,130 +1,294 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="journal">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sam Buckberry, PhD</title>
-    <meta name="description" content="Sam Buckberry is a genomics researcher leading epigenetics research in Indigenous health at The Kids Research Institute Australia and Australian National University.">
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'warm-white': '#F8F7F5',
-                        'charcoal': '#1E1E1E',
-                        'bronze': '#A67C52',
-                        'bronze-dark': '#8B6544',
-                        'grey-light': '#E8E6E3',
-                        'grey-mid': '#6B6B6B',
-                    },
-                    fontFamily: {
-                        'sans': ['Inter', 'system-ui', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <style>
-        html { scroll-behavior: smooth; }
-        body { 
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam Buckberry, PhD</title>
+<meta name="description" content="Sam Buckberry is Head of Epigenetics at Black Ochre Data Labs, The Kids Research Institute Australia, working on the epigenetics of health and disease.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/theme.css">
+<link rel="stylesheet" href="/assets/css/home.css">
+<link rel="stylesheet" href="/assets/figure/schematic.css">
 </head>
-<body class="bg-warm-white text-charcoal font-sans">
-    
-    <!-- Navigation -->
-    <nav class="fixed top-0 left-0 right-0 bg-warm-white/90 backdrop-blur-sm z-50 border-b border-grey-light/50">
-        <div class="max-w-4xl mx-auto px-6 py-4">
-            <div class="flex justify-between items-center">
-                <a href="/" class="text-lg font-medium tracking-tight hover:text-bronze transition-colors">
-                    Sam Buckberry
-                </a>
-                <div class="flex gap-8 text-sm">
-                    <a href="/" class="text-charcoal font-medium">About</a>
-                    <a href="/cv/" class="text-grey-mid hover:text-charcoal transition-colors">CV</a>
-                    <a href="/publications/" class="text-grey-mid hover:text-charcoal transition-colors">Publications</a>
-                </div>
-            </div>
-        </div>
-    </nav>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
 
-    <!-- Hero Section -->
-    <main class="min-h-screen flex items-center justify-center px-6 pt-20">
-        <div class="max-w-4xl w-full py-16 md:py-24">
-            <div class="grid md:grid-cols-[220px_1fr] gap-12 md:gap-16 items-start">
-                
-                <!-- Photo -->
-                <div class="flex justify-center md:justify-start">
-                    <div class="relative">
-                        <img 
-                            src="/assets/images/headshot.jpg" 
-                            alt="Sam Buckberry" 
-                            class="w-44 h-44 md:w-52 md:h-52 object-cover rounded-2xl shadow-lg"
-                        >
-                    </div>
-                </div>
+<header class="site-header">
+<a class="site-mark" href="/"><svg aria-hidden="true" viewBox="0 0 40 12"><path class="track-line" d="M5 6H35"/><circle class="track-full" cx="6" cy="6" r="4"/><circle class="track-open" cx="20" cy="6" r="3.25"/><circle class="track-lit" cx="34" cy="6" r="4"/></svg>Sam Buckberry</a>
+<nav aria-label="Main">
+<a href="#questions">Questions</a>
+<a href="#projects">Projects</a>
+<a href="#method">Method</a>
+<a href="/cv/">CV</a>
+<a href="/publications/">Publications</a>
+</nav>
+</header>
 
-                <!-- Content -->
-                <div class="space-y-8">
-                    <div class="space-y-4">
-                        <h1 class="text-3xl md:text-4xl font-semibold tracking-tight">
-                            Sam Buckberry<span class="text-bronze">,</span> PhD
-                        </h1>
-                        <p class="text-xl text-grey-mid font-light">
-                            Epigenetics, Genomics and Computational Biology
-                        </p>
-                    </div>
+<main id="main">
 
-                    <div class="space-y-4 text-lg leading-relaxed">
-                        <p>
-                            I'm an NHMRC Emerging Leader Investigator Fellow, and lead the Epigenetics of Health and Disease program in <a href="https://blackochrelabs.au/team/" class="text-bronze hover:text-bronze-dark transition-colors underline underline-offset-2">Black Ochre Data Labs</a> at <a href="https://www.thekids.org.au/contact-us/our-people/b/dr-sam-buckberry/" class="text-bronze hover:text-bronze-dark transition-colors underline underline-offset-2">The Kids Research Institute Australia</a>. I'm also an <a href="https://research-repository.uwa.edu.au/en/persons/sam-buckberry/" class="text-bronze hover:text-bronze-dark transition-colors underline underline-offset-2">Adjunct Senior Lecturer at the University of Western Australia</a>, and serve on the WA Department of Health Human Research Ethics Committee.
-                        </p>
-                        <p>
-                            We use genomics technologies and computational methods to predict, prevent, and treat disease. Our current work includes developing new knowledge of cardiometabolic disease and precision medicine tools with the PROPHECY cohort, combining population-scale epigenomics, genetics, and precision medicine to benefit Indigenous Australians.
-                        </p>
-                    </div>
+<section class="hero">
+<h1>Sam Buckberry</h1>
+<p class="tagline">Epigenetics of Health and Disease</p>
+<svg class="track" aria-hidden="true" viewBox="0 0 948 18"><path class="track-line" d="M9 9H939"/><circle class="track-full" cx="9" cy="9" r="7"/><circle class="track-full" cx="39" cy="9" r="7"/><circle class="track-open" cx="69" cy="9" r="6.25"/><circle class="track-lit" cx="99" cy="9" r="7"/><circle class="track-full" cx="129" cy="9" r="7"/><circle class="track-full" cx="159" cy="9" r="7"/><circle class="track-full" cx="189" cy="9" r="7"/><circle class="track-full" cx="219" cy="9" r="7"/><circle class="track-full" cx="249" cy="9" r="7"/><circle class="track-full" cx="279" cy="9" r="7"/><circle class="track-full" cx="309" cy="9" r="7"/><circle class="track-full" cx="339" cy="9" r="7"/><circle class="track-full" cx="369" cy="9" r="7"/><circle class="track-open" cx="399" cy="9" r="6.25"/><circle class="track-lit" cx="429" cy="9" r="7"/><circle class="track-full" cx="459" cy="9" r="7"/><circle class="track-open" cx="489" cy="9" r="6.25"/><circle class="track-open" cx="519" cy="9" r="6.25"/><circle class="track-full" cx="549" cy="9" r="7"/><circle class="track-full" cx="579" cy="9" r="7"/><circle class="track-open" cx="609" cy="9" r="6.25"/><circle class="track-full" cx="639" cy="9" r="7"/><circle class="track-open" cx="669" cy="9" r="6.25"/><circle class="track-full" cx="699" cy="9" r="7"/><circle class="track-full" cx="729" cy="9" r="7"/><circle class="track-full" cx="759" cy="9" r="7"/><circle class="track-lit" cx="789" cy="9" r="7"/><circle class="track-full" cx="819" cy="9" r="7"/><circle class="track-open" cx="849" cy="9" r="6.25"/><circle class="track-full" cx="879" cy="9" r="7"/><circle class="track-full" cx="909" cy="9" r="7"/><circle class="track-open" cx="939" cy="9" r="6.25"/></svg>
+<p class="identity"><strong>BSc, BHlthSc (Hons), PhD</strong>
+Head of Epigenetics, <a href="https://blackochrelabs.au/team/">Black Ochre Data Labs</a> — <a href="https://www.thekids.org.au/contact-us/our-people/b/dr-sam-buckberry/">The Kids Research Institute Australia</a>. NHMRC Emerging Leadership Fellow. Adjunct Senior Lecturer at <a href="https://research-repository.uwa.edu.au/en/persons/sam-buckberry/">The University of Western Australia</a> and the Australian National University.</p>
+<p class="statement">The epigenome records the combined action of genetic variation, development, cell identity and environment. We work to separate those contributions, and to use what they reveal to understand, predict and prevent disease.</p>
+<p class="lead">Our work spans scales: from the regulatory mechanisms that establish and maintain DNA methylation in single cells, to whole-genome methylomes across longitudinal human cohorts. We develop the computational and statistical methods needed to interpret those data, and increasingly the agentic systems needed to analyse them at scale.</p>
+</section>
 
-                </div>
-            </div>
+<!-- To change the figure: python3 figure/set-hero.py schematic (or data) -->
+<!-- hero-figure:start -->
+<figure class="hero-figure">
+<div class="fig-wide">
+<svg class="schem" viewBox="0 0 640 458" role="img" aria-label="Three-panel schematic. a: genetic variation, development, cell identity and environment converge on DNA methylation. b: a regulatory variant roughly six kilobases away contacts a CpG island through a chromatin loop, so one allele leaves the island unmethylated and the other methylated. c: the observed variation in methylation at that site is attributed between genetics, cell composition, environment, development and an unexplained remainder.">
+<text class="pl" x="16" y="16">a</text><text class="pt" x="30" y="16">Four sources converge on the epigenome</text>
+<rect class="unit" x="51" y="28" width="118" height="24" rx="2"/><text class="unit-label" x="110.0" y="40.0" text-anchor="middle" dy=".33em">Genetic variation</text>
+<rect class="unit" x="191" y="28" width="118" height="24" rx="2"/><text class="unit-label" x="250.0" y="40.0" text-anchor="middle" dy=".33em">Development</text>
+<rect class="unit" x="331" y="28" width="118" height="24" rx="2"/><text class="unit-label" x="390.0" y="40.0" text-anchor="middle" dy=".33em">Cell identity</text>
+<rect class="unit" x="471" y="28" width="118" height="24" rx="2"/><text class="unit-label" x="530.0" y="40.0" text-anchor="middle" dy=".33em">Environment</text>
+<path class="flow" d="M110.0 52C110.0 70 320.0 64 320.0 82"/>
+<path class="flow" d="M250.0 52C250.0 70 320.0 64 320.0 82"/>
+<path class="flow" d="M390.0 52C390.0 70 320.0 64 320.0 82"/>
+<path class="flow" d="M530.0 52C530.0 70 320.0 64 320.0 82"/>
+<path class="flow" d="M320 82v12"/>
+<path class="head" d="M316.5 91l3.5 4 3.5-4"/>
+<path class="rail" d="M60 102H580 M60 109H580"/><path class="rung" d="M71 102v7"/><path class="rung" d="M82 102v7"/><path class="rung" d="M93 102v7"/><path class="rung" d="M104 102v7"/><path class="rung" d="M115 102v7"/><path class="rung" d="M126 102v7"/><path class="rung" d="M137 102v7"/><path class="rung" d="M148 102v7"/><path class="rung" d="M159 102v7"/><path class="rung" d="M170 102v7"/><path class="rung" d="M181 102v7"/><path class="rung" d="M192 102v7"/><path class="rung" d="M203 102v7"/><path class="rung" d="M214 102v7"/><path class="rung" d="M225 102v7"/><path class="rung" d="M236 102v7"/><path class="rung" d="M247 102v7"/><path class="rung" d="M258 102v7"/><path class="rung" d="M269 102v7"/><path class="rung" d="M280 102v7"/><path class="rung" d="M291 102v7"/><path class="rung" d="M302 102v7"/><path class="rung" d="M313 102v7"/><path class="rung" d="M324 102v7"/><path class="rung" d="M335 102v7"/><path class="rung" d="M346 102v7"/><path class="rung" d="M357 102v7"/><path class="rung" d="M368 102v7"/><path class="rung" d="M379 102v7"/><path class="rung" d="M390 102v7"/><path class="rung" d="M401 102v7"/><path class="rung" d="M412 102v7"/><path class="rung" d="M423 102v7"/><path class="rung" d="M434 102v7"/><path class="rung" d="M445 102v7"/><path class="rung" d="M456 102v7"/><path class="rung" d="M467 102v7"/><path class="rung" d="M478 102v7"/><path class="rung" d="M489 102v7"/><path class="rung" d="M500 102v7"/><path class="rung" d="M511 102v7"/><path class="rung" d="M522 102v7"/><path class="rung" d="M533 102v7"/><path class="rung" d="M544 102v7"/><path class="rung" d="M555 102v7"/><path class="rung" d="M566 102v7"/><path class="rung" d="M577 102v7"/>
+<path class="stem" d="M84.0 102V89.0"/><circle class="cpg-fill" cx="84.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M116.0 102V89.0"/><circle class="cpg-open" cx="116.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M148.0 102V89.0"/><circle class="cpg-fill" cx="148.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M180.0 102V89.0"/><circle class="cpg-fill" cx="180.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M212.0 102V89.0"/><circle class="cpg-open" cx="212.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M250.0 102V89.0"/><circle class="cpg-fill" cx="250.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M286.0 102V89.0"/><circle class="cpg-open" cx="286.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M356.0 102V89.0"/><circle class="cpg-fill" cx="356.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M392.0 102V89.0"/><circle class="cpg-open" cx="392.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M428.0 102V89.0"/><circle class="cpg-fill" cx="428.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M466.0 102V89.0"/><circle class="cpg-fill" cx="466.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M502.0 102V89.0"/><circle class="cpg-open" cx="502.0" cy="86.6" r="3.4"/>
+<path class="stem" d="M544.0 102V89.0"/><circle class="cpg-fill" cx="544.0" cy="86.6" r="3.4"/>
+<text class="note" x="60" y="128">DNA methylation</text>
+<text class="pl" x="16" y="172">b</text><text class="pt" x="30" y="172">A distal variant can set the state of a CpG island</text>
+<rect class="band" x="150" y="213" width="100" height="34"/>
+<path class="rail" d="M60 240H580 M60 247H580"/><path class="rung" d="M71 240v7"/><path class="rung" d="M82 240v7"/><path class="rung" d="M93 240v7"/><path class="rung" d="M104 240v7"/><path class="rung" d="M115 240v7"/><path class="rung" d="M126 240v7"/><path class="rung" d="M137 240v7"/><path class="rung" d="M148 240v7"/><path class="rung" d="M159 240v7"/><path class="rung" d="M170 240v7"/><path class="rung" d="M181 240v7"/><path class="rung" d="M192 240v7"/><path class="rung" d="M203 240v7"/><path class="rung" d="M214 240v7"/><path class="rung" d="M225 240v7"/><path class="rung" d="M236 240v7"/><path class="rung" d="M247 240v7"/><path class="rung" d="M258 240v7"/><path class="rung" d="M269 240v7"/><path class="rung" d="M280 240v7"/><path class="rung" d="M291 240v7"/><path class="rung" d="M302 240v7"/><path class="rung" d="M313 240v7"/><path class="rung" d="M324 240v7"/><path class="rung" d="M335 240v7"/><path class="rung" d="M346 240v7"/><path class="rung" d="M357 240v7"/><path class="rung" d="M368 240v7"/><path class="rung" d="M379 240v7"/><path class="rung" d="M390 240v7"/><path class="rung" d="M401 240v7"/><path class="rung" d="M412 240v7"/><path class="rung" d="M423 240v7"/><path class="rung" d="M434 240v7"/><path class="rung" d="M445 240v7"/><path class="rung" d="M456 240v7"/><path class="rung" d="M467 240v7"/><path class="rung" d="M478 240v7"/><path class="rung" d="M489 240v7"/><path class="rung" d="M500 240v7"/><path class="rung" d="M511 240v7"/><path class="rung" d="M522 240v7"/><path class="rung" d="M533 240v7"/><path class="rung" d="M544 240v7"/><path class="rung" d="M555 240v7"/><path class="rung" d="M566 240v7"/><path class="rung" d="M577 240v7"/>
+<text class="note" x="200" y="208" text-anchor="middle">CpG island</text>
+<path class="loop" d="M470 238Q335 188 200 238"/>
+<text class="note accent" x="335.0" y="202" text-anchor="middle">chromatin looping</text>
+<path class="variant" d="M470 238.5l5 5-5 5-5-5Z"/>
+<text class="note accent" x="482" y="230">regulatory variant</text>
+<path class="measure" d="M200 251v6M470 251v6M200 254H470"/>
+<text class="note" x="335.0" y="270" text-anchor="middle">&#8776; 6 kb</text>
+<text class="row-label" x="130" y="288" text-anchor="end" dy=".33em">allele A</text>
+<circle class="cpg-open" cx="146" cy="288" r="3.4"/>
+<circle class="cpg-open" cx="159" cy="288" r="3.4"/>
+<circle class="cpg-open" cx="172" cy="288" r="3.4"/>
+<circle class="cpg-open" cx="185" cy="288" r="3.4"/>
+<circle class="cpg-open" cx="198" cy="288" r="3.4"/>
+<circle class="cpg-open" cx="211" cy="288" r="3.4"/>
+<circle class="cpg-open" cx="224" cy="288" r="3.4"/>
+<circle class="cpg-open" cx="237" cy="288" r="3.4"/>
+<text class="note" x="268" y="288" dy=".33em">island stays unmethylated</text>
+<text class="row-label" x="130" y="314" text-anchor="end" dy=".33em">allele B</text>
+<circle class="cpg-fill" cx="146" cy="314" r="3.4"/>
+<circle class="cpg-fill" cx="159" cy="314" r="3.4"/>
+<circle class="cpg-fill" cx="172" cy="314" r="3.4"/>
+<circle class="cpg-fill" cx="185" cy="314" r="3.4"/>
+<circle class="cpg-fill" cx="198" cy="314" r="3.4"/>
+<circle class="cpg-fill" cx="211" cy="314" r="3.4"/>
+<circle class="cpg-fill" cx="224" cy="314" r="3.4"/>
+<circle class="cpg-fill" cx="237" cy="314" r="3.4"/>
+<text class="note" x="268" y="314" dy=".33em">island becomes methylated</text>
+<text class="pl" x="16" y="348">c</text><text class="pt" x="30" y="348">Attributing the variation</text>
+<rect class="observed" x="160" y="364" width="320" height="22" rx="2"/>
+<text class="unit-label" x="320" y="375" text-anchor="middle" dy=".33em">variation in methylation at this site</text>
+<path class="flow" d="M320 386C320 404 72.0 398 72.0 416"/>
+<path class="head" d="M68.5 412l3.5 4 3.5-4"/>
+<rect class="unit" x="20" y="420" width="104" height="24" rx="2"/><text class="unit-label" x="72.0" y="432.0" text-anchor="middle" dy=".33em">Genetics</text>
+<path class="flow" d="M320 386C320 404 196.0 398 196.0 416"/>
+<path class="head" d="M192.5 412l3.5 4 3.5-4"/>
+<rect class="unit" x="144" y="420" width="104" height="24" rx="2"/><text class="unit-label" x="196.0" y="432.0" text-anchor="middle" dy=".33em">Cell composition</text>
+<path class="flow" d="M320 386C320 404 320.0 398 320.0 416"/>
+<path class="head" d="M316.5 412l3.5 4 3.5-4"/>
+<rect class="unit" x="268" y="420" width="104" height="24" rx="2"/><text class="unit-label" x="320.0" y="432.0" text-anchor="middle" dy=".33em">Environment</text>
+<path class="flow" d="M320 386C320 404 444.0 398 444.0 416"/>
+<path class="head" d="M440.5 412l3.5 4 3.5-4"/>
+<rect class="unit" x="392" y="420" width="104" height="24" rx="2"/><text class="unit-label" x="444.0" y="432.0" text-anchor="middle" dy=".33em">Development</text>
+<path class="flow" d="M320 386C320 404 568.0 398 568.0 416"/>
+<path class="head" d="M564.5 412l3.5 4 3.5-4"/>
+<rect class="unit dashed" x="516" y="420" width="104" height="24" rx="2"/><text class="unit-label" x="568.0" y="432.0" text-anchor="middle" dy=".33em">Unexplained</text>
+</svg>
+</div>
+<div class="fig-narrow">
+<svg class="schem" viewBox="0 0 290 548" role="img" aria-label="Three-panel schematic. a: genetic variation, development, cell identity and environment converge on DNA methylation. b: a regulatory variant roughly six kilobases away contacts a CpG island through a chromatin loop, so one allele leaves the island unmethylated and the other methylated. c: the observed variation in methylation at that site is attributed between genetics, cell composition, environment, development and an unexplained remainder.">
+<text class="pl" x="10" y="14">a</text><text class="pt" x="23" y="14">Four sources converge on the epigenome</text>
+<path class="flow" d="M145 40V108"/>
+<path class="flow" d="M135 40H155"/>
+<rect class="unit" x="10" y="28" width="125" height="24" rx="2"/><text class="unit-label" x="72.5" y="40.0" text-anchor="middle" dy=".33em">Genetic variation</text>
+<path class="flow" d="M135 40H155"/>
+<rect class="unit" x="155" y="28" width="125" height="24" rx="2"/><text class="unit-label" x="217.5" y="40.0" text-anchor="middle" dy=".33em">Development</text>
+<path class="flow" d="M135 74H155"/>
+<rect class="unit" x="10" y="62" width="125" height="24" rx="2"/><text class="unit-label" x="72.5" y="74.0" text-anchor="middle" dy=".33em">Cell identity</text>
+<path class="flow" d="M135 74H155"/>
+<rect class="unit" x="155" y="62" width="125" height="24" rx="2"/><text class="unit-label" x="217.5" y="74.0" text-anchor="middle" dy=".33em">Environment</text>
+<path class="head" d="M141.5 105l3.5 4 3.5-4"/>
+<path class="rail" d="M10 126H280 M10 133H280"/><path class="rung" d="M21 126v7"/><path class="rung" d="M32 126v7"/><path class="rung" d="M43 126v7"/><path class="rung" d="M54 126v7"/><path class="rung" d="M65 126v7"/><path class="rung" d="M76 126v7"/><path class="rung" d="M87 126v7"/><path class="rung" d="M98 126v7"/><path class="rung" d="M109 126v7"/><path class="rung" d="M120 126v7"/><path class="rung" d="M131 126v7"/><path class="rung" d="M142 126v7"/><path class="rung" d="M153 126v7"/><path class="rung" d="M164 126v7"/><path class="rung" d="M175 126v7"/><path class="rung" d="M186 126v7"/><path class="rung" d="M197 126v7"/><path class="rung" d="M208 126v7"/><path class="rung" d="M219 126v7"/><path class="rung" d="M230 126v7"/><path class="rung" d="M241 126v7"/><path class="rung" d="M252 126v7"/><path class="rung" d="M263 126v7"/><path class="rung" d="M274 126v7"/>
+<path class="stem" d="M24.0 126V113.0"/><circle class="cpg-fill" cx="24.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M44.0 126V113.0"/><circle class="cpg-open" cx="44.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M64.0 126V113.0"/><circle class="cpg-fill" cx="64.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M84.0 126V113.0"/><circle class="cpg-fill" cx="84.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M104.0 126V113.0"/><circle class="cpg-open" cx="104.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M122.0 126V113.0"/><circle class="cpg-fill" cx="122.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M168.0 126V113.0"/><circle class="cpg-open" cx="168.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M188.0 126V113.0"/><circle class="cpg-fill" cx="188.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M208.0 126V113.0"/><circle class="cpg-fill" cx="208.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M228.0 126V113.0"/><circle class="cpg-open" cx="228.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M248.0 126V113.0"/><circle class="cpg-fill" cx="248.0" cy="110.6" r="3.4"/>
+<path class="stem" d="M268.0 126V113.0"/><circle class="cpg-fill" cx="268.0" cy="110.6" r="3.4"/>
+<text class="note" x="10" y="149">DNA methylation</text>
+<text class="pl" x="10" y="184">b</text><text class="pt" x="23" y="184">A distal variant can set the state of a CpG island</text>
+<rect class="band" x="40" y="225" width="70" height="34"/>
+<path class="rail" d="M10 252H280 M10 259H280"/><path class="rung" d="M21 252v7"/><path class="rung" d="M32 252v7"/><path class="rung" d="M43 252v7"/><path class="rung" d="M54 252v7"/><path class="rung" d="M65 252v7"/><path class="rung" d="M76 252v7"/><path class="rung" d="M87 252v7"/><path class="rung" d="M98 252v7"/><path class="rung" d="M109 252v7"/><path class="rung" d="M120 252v7"/><path class="rung" d="M131 252v7"/><path class="rung" d="M142 252v7"/><path class="rung" d="M153 252v7"/><path class="rung" d="M164 252v7"/><path class="rung" d="M175 252v7"/><path class="rung" d="M186 252v7"/><path class="rung" d="M197 252v7"/><path class="rung" d="M208 252v7"/><path class="rung" d="M219 252v7"/><path class="rung" d="M230 252v7"/><path class="rung" d="M241 252v7"/><path class="rung" d="M252 252v7"/><path class="rung" d="M263 252v7"/><path class="rung" d="M274 252v7"/>
+<text class="note" x="75" y="218" text-anchor="middle">CpG island</text>
+<path class="loop" d="M225 250Q150 200 75 250"/>
+<text class="note accent" x="150" y="218" text-anchor="middle">chromatin looping</text>
+<path class="variant" d="M225 250.5l5 5-5 5-5-5Z"/>
+<text class="note accent" x="282" y="233" text-anchor="end">regulatory variant</text>
+<path class="measure" d="M75 263v6M225 263v6M75 266H225"/>
+<text class="note" x="150" y="280" text-anchor="middle">&#8776; 6 kb</text>
+<text class="row-label" x="10" y="304" dy=".33em">allele A</text>
+<circle class="cpg-open" cx="60" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="72" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="84" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="96" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="108" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="120" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="132" cy="304" r="3.4"/>
+<circle class="cpg-open" cx="144" cy="304" r="3.4"/>
+<text class="note" x="156" y="304" dy=".33em">island stays unmethylated</text>
+<text class="row-label" x="10" y="328" dy=".33em">allele B</text>
+<circle class="cpg-fill" cx="60" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="72" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="84" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="96" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="108" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="120" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="132" cy="328" r="3.4"/>
+<circle class="cpg-fill" cx="144" cy="328" r="3.4"/>
+<text class="note" x="156" y="328" dy=".33em">island becomes methylated</text>
+<text class="pl" x="10" y="370">c</text><text class="pt" x="23" y="370">Attributing the variation</text>
+<rect class="observed" x="35" y="384" width="220" height="24" rx="2"/>
+<text class="unit-label" x="145" y="396" text-anchor="middle" dy=".33em">variation in methylation at this site</text>
+<path class="flow" d="M145 408V506"/>
+<path class="head" d="M141.5 503l3.5 4 3.5-4"/>
+<path class="flow" d="M135 436H155"/>
+<rect class="unit" x="10" y="424" width="125" height="24" rx="2"/><text class="unit-label" x="72.5" y="436.0" text-anchor="middle" dy=".33em">Genetics</text>
+<path class="flow" d="M135 436H155"/>
+<rect class="unit" x="155" y="424" width="125" height="24" rx="2"/><text class="unit-label" x="217.5" y="436.0" text-anchor="middle" dy=".33em">Cell composition</text>
+<path class="flow" d="M135 472H155"/>
+<rect class="unit" x="10" y="460" width="125" height="24" rx="2"/><text class="unit-label" x="72.5" y="472.0" text-anchor="middle" dy=".33em">Environment</text>
+<path class="flow" d="M135 472H155"/>
+<rect class="unit" x="155" y="460" width="125" height="24" rx="2"/><text class="unit-label" x="217.5" y="472.0" text-anchor="middle" dy=".33em">Development</text>
+<rect class="unit dashed" x="82" y="511" width="125" height="24" rx="2"/><text class="unit-label" x="144.5" y="523.0" text-anchor="middle" dy=".33em">Unexplained</text>
+</svg>
+</div>
+<figcaption>Schematic, not data. (a) Genetic variation, development, cell identity and environment all act on DNA methylation. (b) A regulatory variant several kilobases from a CpG island can set the state of that island through chromatin looping. (c) The task is then to partition the variation observed at a site between genetics, cell-type composition, environment and development, and to say how much remains unexplained.</figcaption>
+</figure>
+<!-- hero-figure:end -->
 
-            <!-- Contact Section -->
-            <div class="mt-24 pt-12 border-t border-grey-light">
-                <div class="grid md:grid-cols-2 gap-8">
-                    <div>
-                        <h2 class="text-sm font-medium text-grey-mid uppercase tracking-wider mb-4">Contact</h2>
-                        <a href="mailto:sam.buckberry@thekids.org.au" class="text-lg text-bronze hover:text-bronze-dark transition-colors">
-                            sam.buckberry@thekids.org.au
-                        </a>
-                    </div>
-                    <div>
-                        <h2 class="text-sm font-medium text-grey-mid uppercase tracking-wider mb-4">Profiles</h2>
-                        <div class="flex flex-wrap gap-6 text-sm">
-                            <a href="https://scholar.google.com.au/citations?hl=en&user=b--b_fUAAAAJ" class="text-charcoal hover:text-bronze transition-colors" target="_blank" rel="noopener">
-                                Google Scholar
-                            </a>
-                            <a href="https://orcid.org/0000-0003-2388-6046" class="text-charcoal hover:text-bronze transition-colors" target="_blank" rel="noopener">
-                                ORCID
-                            </a>
-                            <a href="https://www.linkedin.com/in/sambuckberry/" class="text-charcoal hover:text-bronze transition-colors" target="_blank" rel="noopener">
-                                LinkedIn
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<section class="section" id="questions">
+<p class="eyebrow">Open</p>
+<h2>Research questions</h2>
 
-        </div>
-    </main>
+<article class="entry">
+<h3>How do genetic variants shape DNA methylation in health and disease?</h3>
+<p>Most heritability for common disease lies outside coding sequence, in regulatory variation we can detect but cannot yet interpret. This is also the case for many rare and undiagnosed diseases. Mapping the effects of variants on the methylome is one route from association to mechanism — and the same logic scales in both directions, from modelling a single patient's disease-causing variant in cells to quantifying regulatory variation across a whole cohort.</p>
+</article>
 
+<article class="entry">
+<h3>How are environment and life history reflected in the epigenome?</h3>
+<p>Exposure, development and environment leave molecular signatures that genotype alone cannot account for. Resolving those contributions is the harder half of the problem, and it turns on a distinction that is easy to state and difficult to establish: which signatures are stable, which are reversible, and which merely record an exposure rather than mediating its effect on risk.</p>
+</article>
+
+<article class="entry">
+<h3>Can epigenetic signatures become predictive and diagnostic tools that change clinical practice?</h3>
+<p>An association that replicates across cohorts is not yet an assay. The distance between the two is measurement precision, calibration in the population the test will be used in, and evidence a clinical service can act on. We are interested in signatures that survive all three.</p>
+</article>
+
+<article class="entry">
+<h3>How can agentic engineering pioneer the next revolution in genomics and precision medicine?</h3>
+<p>Genomic analysis has always been rate-limited by the analyst, not the sequencer. Agentic systems change that constraint — but only if what they produce is verifiable. We are building and testing workflows where an agent specifies an analysis, evaluates it against held-out data and negative controls, and emits a record another researcher can reproduce and contest.</p>
+</article>
+
+<article class="entry">
+<h3>Can sovereign data systems enforce the governance they run under?</h3>
+<p>Analysis at population scale conventionally means moving data to compute. The alternative is to move the analysis instead, so that data remain under the control of the communities and institutions holding them. That only helps if the governance travels with it. Consent, access conditions and withdrawal are set out in agreements that matter, but are enforced today largely by good faith and audit after the fact. Making them machine-readable and enforced at the point of access is a problem sitting squarely at the intersection of genomics, privacy, data security and AI.</p>
+</article>
+</section>
+
+<section class="section" id="projects">
+<p class="eyebrow">In progress</p>
+<h2>Current projects</h2>
+<p class="section-intro">Active, not complete.</p>
+
+<article class="entry">
+<h3>PROPHECY epigenetics program</h3>
+<p>PROPHECY is an Aboriginal longitudinal cohort established to investigate cardiometabolic disease: multi-omic, deeply phenotyped, and now more than 1,200 participants. Our program within it is whole-genome sequencing and EM-seq methylome profiling, sampled repeatedly across follow-up.</p>
+<p class="meta">NHMRC Investigator Grant · 2025–2029</p>
+</article>
+
+<article class="entry">
+<h3>Biomarkers for clinical use</h3>
+<p>Developing epigenetic biomarkers for cardiometabolic risk, and extending polygenic risk scores with methylation and quantitative trait (mQTL) information to improve prediction in the populations where the burden is greatest.</p>
+<p class="meta">MRFF Genomics Health Futures Mission · 2022–2024</p>
+</article>
+
+<article class="entry">
+<h3>Data sovereignty by design</h3>
+<p>Computational systems in which governance conditions agreed with participating communities are enforced by the architecture itself, so that population-scale analysis requires as little trust as possible from anyone involved.</p>
+<p class="meta">Ongoing</p>
+</article>
+
+<article class="entry">
+<h3>Verifiable agentic workflows</h3>
+<p>Engineering the next generation of bioinformatics workflows for genomics and precision medicine: agent-driven analyses built to be robust and verifiable by construction, at a frontier that is moving faster than the methods literature can document it.</p>
+<p class="meta">Open, ongoing</p>
+</article>
+</section>
+
+<section class="section" id="method">
+<p class="eyebrow">Method</p>
+<h2>Reproducibility without the data</h2>
+<p class="section-intro">Why the usual guarantee is unavailable, and what replaces it.</p>
+<div class="prose">
+<p>The standard guarantee of reproducible research is that another group can obtain the data and re-run the analysis. For human genomic data that guarantee rarely holds. Access is restricted by construction — by consent conditions, ethics approvals and data-sharing agreements — and as genetic privacy becomes a sharper concern, those restrictions are tightening rather than easing.</p>
+<p>Where analysis must run inside a controlled environment and the underlying data cannot leave it, auditability is not a matter of good practice — it is the only basis on which anyone outside that environment can evaluate a result.</p>
+<p>Meeting that standard needs tooling the field does not yet have. The documents that govern this work — approvals, consent conditions, governance agreements — are written in prose and read by people. The analyses they govern run in code and are read by almost no one. Closing that gap means translating governance into constraints a system can enforce, so that an analysis is bounded by the question it was approved for and cannot quietly extend into questions it was not.</p>
+<p>Within those bounds, the burden falls back on the analysis itself. A population-scale methylome study is a long sequence of decisions: coverage and quality thresholds, correction for batch and cell-type composition, the choice of covariates, the handling of relatedness. Each is defensible alone, and together they define a garden of forking paths in which a study can arrive at a confident wrong answer without any step visibly failing. What can leave the environment is the record — which path was taken, what was tested against negative controls and permutation, and what those tests ruled out.</p>
+</div>
+<p class="pull">The question is not whether a model can write the analysis. It is whether the analysis can be shown to be wrong.</p>
+</section>
+
+</main>
+
+<footer class="section contact" id="contact">
+<img class="portrait" src="/assets/images/headshot-400.jpg" width="132" height="132" alt="Sam Buckberry">
+<div>
+<h2>Get in touch</h2>
+<a class="email" href="mailto:sam.buckberry@thekids.org.au">sam.buckberry@thekids.org.au</a>
+<p>Enquiries welcome from prospective PhD students and postdocs, and from anyone interested in collaborating.</p>
+<h2 class="elsewhere">Elsewhere</h2>
+<ul class="links">
+<li><a href="/cv/">CV</a></li>
+<li><a href="/publications/">Publications</a></li>
+<li><a href="https://github.com/SamBuckberry">GitHub</a></li>
+<li><a href="https://scholar.google.com.au/citations?hl=en&amp;user=b--b_fUAAAAJ">Scholar</a></li>
+<li><a href="https://orcid.org/0000-0003-2388-6046">ORCID</a></li>
+<li><a href="https://www.linkedin.com/in/sambuckberry/">LinkedIn</a></li>
+</ul>
+</div>
+</footer>
+
+</div>
 </body>
 </html>
